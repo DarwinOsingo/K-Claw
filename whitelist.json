@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "description": "K-Claw approved skill whitelist",
+  "approved": [
+    "mpesa-daraja",
+    "kra-itax",
+    "kra-etims",
+    "nhif-nssf"
+  ],
+  "community_approved": [],
+  "blocked": []
+}

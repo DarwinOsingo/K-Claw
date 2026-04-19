@@ -34,7 +34,7 @@ Built on [OpenClaw](https://openclaw.ai) + [Gemma 4](https://ai.google.dev/gemma
 
 ```bash
 # 1. Clone this repo
-git clone https://github.com/YOUR_USERNAME/k-claw.git
+git clone https://github.com/DarwinOsingo/K-Claw
 cd k-claw
 
 # 2. Copy env template and add your API keys
@@ -72,7 +72,7 @@ Your credentials and documents never leave your machine.
 
 ## Built by
 
-[Darwin Osteen](https://github.com/YOUR_USERNAME) — ML Researcher, JKUAT  
+[Darwin Osteen](https://github.com/DarwinOsingo) — ML Researcher, JKUAT  
 Nairobi, Kenya
 
 ---
